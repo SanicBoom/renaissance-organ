@@ -85,5 +85,169 @@
     "full_room_gs2_rr1": "full/RenOrgan_Full_Room_G#2_rr1.wav",
     "full_room_gs3_rr1": "full/RenOrgan_Full_Room_G#3_rr1.wav",
     "full_room_gs4_rr1": "full/RenOrgan_Full_Room_G#4_rr1.wav"
-  }
+  },
+  "noteMap": [
+    {
+      "note": "C1",
+      "sample": "4_4foot_room_c1_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "D1",
+      "sample": "4_4foot_room_d1_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "E1",
+      "sample": "4_4foot_room_e1_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "F#1",
+      "sample": "4_4foot_room_fs1_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "G#1",
+      "sample": "4_4foot_room_gs1_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "A#1",
+      "sample": "4_4foot_room_as1_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "C2",
+      "sample": "4_4foot_room_c2_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "D2",
+      "sample": "4_4foot_room_d2_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "E2",
+      "sample": "4_4foot_room_e2_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "F#2",
+      "sample": "4_4foot_room_fs2_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "G#2",
+      "sample": "4_4foot_room_gs2_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "A#2",
+      "sample": "4_4foot_room_as2_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "C3",
+      "sample": "4_4foot_room_c3_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "D3",
+      "sample": "4_4foot_room_d3_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "E3",
+      "sample": "4_4foot_room_e3_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "F#3",
+      "sample": "4_4foot_room_fs3_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "G#3",
+      "sample": "4_4foot_room_gs3_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "A#3",
+      "sample": "4_4foot_room_as3_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "C4",
+      "sample": "4_4foot_room_c4_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "D4",
+      "sample": "4_4foot_room_d4_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "E4",
+      "sample": "4_4foot_room_e4_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "F#4",
+      "sample": "4_4foot_room_fs4_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "G#4",
+      "sample": "4_4foot_room_gs4_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "A#4",
+      "sample": "4_4foot_room_as4_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "C5",
+      "sample": "4_4foot_room_c5_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "D5",
+      "sample": "4_4foot_room_d5_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "E5",
+      "sample": "4_4foot_room_e5_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    }
+  ]
 }
